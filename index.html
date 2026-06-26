@@ -1,0 +1,1907 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giải Pháp Đi Dây Cáp Hợp Vệ Sinh F&B | Murrplastik & T&T Vina</title>
+    <meta name="description" content="Hệ thống quản lý cáp, tấm dẫn cáp thép không gỉ đạt chuẩn FDA/EHEDG cho nhà máy thực phẩm và đồ uống. Phân phối chính hãng bởi T&T Vina.">
+    <link rel="icon" href="https://murrplastikvn.com/favicon.ico" type="image/x-icon">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Core Reset & Variables */
+        :root {
+            --navy: #0B1E36;
+            --blue: #0077B6;
+            --cyan: #06B6D4;
+            --grey-bg: #F4F8FA;
+            --text-dark: #334155;
+            --text-light: #64748B;
+            --white: #FFFFFF;
+            --border: #E2EDF3;
+            --border-hover: rgba(0, 119, 182, 0.25);
+            --shadow-sm: 0 2px 8px rgba(11, 30, 54, 0.04);
+            --shadow-md: 0 8px 30px rgba(11, 30, 54, 0.06);
+            --shadow-lg: 0 20px 40px rgba(11, 30, 54, 0.1);
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 20px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--grey-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            color: var(--navy);
+            line-height: 1.25;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Utility Components */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 28px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            border-radius: var(--radius-sm);
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn-primary {
+            background-color: var(--blue);
+            color: var(--white);
+            box-shadow: 0 4px 14px rgba(0, 119, 182, 0.3);
+        }
+
+        .btn-primary:hover {
+            background-color: #0096C7;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 119, 182, 0.4);
+        }
+
+        .btn-secondary {
+            background-color: var(--white);
+            color: var(--navy);
+            border: 1.5px solid var(--border);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--blue);
+            color: var(--blue);
+            transform: translateY(-2px);
+        }
+
+        .badge-cyan {
+            background-color: rgba(6, 182, 212, 0.1);
+            color: var(--cyan);
+            padding: 6px 12px;
+            border-radius: 50px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: inline-block;
+            margin-bottom: 12px;
+        }
+
+        /* Section styles */
+        .section {
+            padding: 90px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 60px auto;
+        }
+
+        .section-header h2 {
+            font-size: 32px;
+            margin-bottom: 16px;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 12px;
+        }
+
+        .section-header h2::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--blue), var(--cyan));
+            border-radius: 2px;
+        }
+
+        .section-header p {
+            color: var(--text-light);
+            font-size: 16px;
+        }
+
+        /* Header / Navigation */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .header.scrolled {
+            box-shadow: var(--shadow-sm);
+            padding: 10px 0;
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+
+        .logo-wrap {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-main {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 20px;
+            color: var(--navy);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .logo-main span {
+            color: var(--blue);
+        }
+
+        .logo-divider {
+            width: 1px;
+            height: 24px;
+            background-color: var(--border);
+        }
+
+        .logo-partner {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 600;
+            font-size: 12px;
+            color: var(--text-light);
+            letter-spacing: 0.5px;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-link {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--navy);
+        }
+
+        .nav-link:hover {
+            color: var(--blue);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 24px;
+            height: 18px;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            z-index: 1001;
+        }
+
+        .hamburger span {
+            width: 100%;
+            height: 2px;
+            background-color: var(--navy);
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 180px 0 100px 0;
+            background: radial-gradient(circle at 90% 10%, rgba(6, 182, 212, 0.05) 0%, rgba(0, 119, 182, 0.02) 100%), var(--white);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: 42px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            color: var(--navy);
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            color: var(--text-light);
+            margin-bottom: 36px;
+            max-width: 600px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 40px;
+        }
+
+        .hero-trust {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            border-top: 1px solid var(--border);
+            padding-top: 32px;
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .trust-item span {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--navy);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .hero-visual {
+            position: relative;
+        }
+
+        .visual-card {
+            background-color: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .visual-card img {
+            border-radius: var(--radius-md);
+            width: 100%;
+        }
+
+        .floating-spec {
+            position: absolute;
+            bottom: 40px;
+            right: 40px;
+            background-color: var(--navy);
+            border: 1.5px solid var(--cyan);
+            color: var(--white);
+            padding: 16px 20px;
+            border-radius: var(--radius-md);
+            box-shadow: 0 10px 30px rgba(11, 30, 54, 0.2);
+            max-width: 200px;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .floating-spec .spec-title {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 8px;
+            font-weight: 700;
+            color: var(--cyan);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+
+        .floating-spec .spec-val {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 18px;
+            font-weight: 800;
+            margin-bottom: 4px;
+        }
+
+        .floating-spec .spec-desc {
+            font-size: 9px;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.3;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Challenges Section */
+        .challenges-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .challenge-card {
+            background-color: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 30px 24px;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+
+        .challenge-card:hover {
+            border-color: var(--border-hover);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .challenge-icon {
+            font-size: 28px;
+            color: var(--blue);
+            margin-bottom: 20px;
+        }
+
+        .challenge-card h3 {
+            font-size: 16px;
+            margin-bottom: 12px;
+            color: var(--navy);
+        }
+
+        .challenge-card p {
+            font-size: 13px;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* Hygienic Design Section */
+        .hygienic {
+            background-color: var(--white);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .hygienic-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hygienic-content h3 {
+            font-size: 24px;
+            margin-bottom: 24px;
+        }
+
+        .hygienic-list {
+            list-style: none;
+        }
+
+        .hygienic-list li {
+            position: relative;
+            padding-left: 28px;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        .hygienic-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            top: 2px;
+            color: var(--blue);
+            font-weight: 800;
+            font-size: 16px;
+        }
+
+        .hygienic-list li strong {
+            color: var(--navy);
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        /* Showroom / Product Tabs */
+        .showroom-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 48px;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            background-color: var(--white);
+            border: 1px solid var(--border);
+            padding: 12px 24px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 14px;
+            color: var(--text-light);
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .tab-btn:hover {
+            border-color: var(--blue);
+            color: var(--blue);
+        }
+
+        .tab-btn.active {
+            background-color: var(--blue);
+            color: var(--white);
+            border-color: var(--blue);
+            box-shadow: 0 4px 12px rgba(0, 119, 182, 0.2);
+        }
+
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .product-card-wrap {
+            background-color: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            margin-bottom: 40px;
+            align-items: center;
+        }
+
+        .product-info h3 {
+            font-size: 24px;
+            margin-bottom: 12px;
+            color: var(--navy);
+        }
+
+        .product-desc {
+            font-size: 15px;
+            color: var(--text-light);
+            margin-bottom: 24px;
+        }
+
+        .product-features {
+            list-style: none;
+            margin-bottom: 24px;
+        }
+
+        .product-features li {
+            position: relative;
+            padding-left: 24px;
+            margin-bottom: 12px;
+            font-size: 13.5px;
+            color: var(--text-dark);
+        }
+
+        .product-features li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            top: 1px;
+            color: var(--cyan);
+            font-weight: 800;
+        }
+
+        .product-img-wrap {
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 24px;
+            background-color: var(--grey-bg);
+            height: 280px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .product-img-wrap img {
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        /* Spec Table styling */
+        .table-responsive-wrap {
+            width: 100%;
+            overflow-x: auto;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+        }
+
+        .spec-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+            text-align: left;
+            min-width: 600px;
+        }
+
+        .spec-table th {
+            background-color: var(--blue);
+            color: var(--white);
+            padding: 14px 18px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+        }
+
+        .spec-table td {
+            padding: 12px 18px;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-dark);
+        }
+
+        .spec-table tr:nth-child(even) {
+            background-color: var(--grey-bg);
+        }
+
+        .table-tip {
+            font-size: 11px;
+            color: var(--text-light);
+            margin-top: 8px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        /* Case Studies */
+        .cases {
+            background-color: var(--white);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .case-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+
+        .case-card {
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            background-color: var(--white);
+            transition: var(--transition);
+        }
+
+        .case-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .case-img {
+            height: 220px;
+            overflow: hidden;
+            background-color: var(--grey-bg);
+        }
+
+        .case-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .case-card:hover .case-img img {
+            transform: scale(1.05);
+        }
+
+        .case-info {
+            padding: 24px;
+        }
+
+        .case-info h3 {
+            font-size: 16px;
+            margin-bottom: 8px;
+            color: var(--navy);
+            text-transform: uppercase;
+        }
+
+        .case-info .partner-label {
+            font-size: 11px;
+            color: var(--blue);
+            font-weight: 700;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .case-info p {
+            font-size: 13px;
+            color: var(--text-light);
+            margin-bottom: 16px;
+        }
+
+        .case-results {
+            list-style: none;
+            border-top: 1px solid var(--border);
+            padding-top: 16px;
+        }
+
+        .case-results li {
+            position: relative;
+            padding-left: 20px;
+            font-size: 12.5px;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+
+        .case-results li::before {
+            content: "✔";
+            position: absolute;
+            left: 0;
+            color: var(--cyan);
+        }
+
+        /* Contact & Lead Capture Form */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 60px;
+            align-items: stretch;
+        }
+
+        .contact-form-wrap {
+            background-color: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .contact-form-wrap h3 {
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+
+        .contact-form-wrap p {
+            font-size: 14px;
+            color: var(--text-light);
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-label {
+            display: block;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            margin-bottom: 8px;
+            color: var(--navy);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            color: var(--text-dark);
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--blue);
+            box-shadow: 0 0 0 3px rgba(0, 119, 182, 0.1);
+        }
+
+        .contact-info-panel {
+            background-color: var(--navy);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            color: var(--white);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .info-panel-top h3 {
+            color: var(--white);
+            font-size: 22px;
+            margin-bottom: 24px;
+        }
+
+        .contact-detail-row {
+            margin-bottom: 28px;
+        }
+
+        .contact-detail-row label {
+            display: block;
+            font-size: 10px;
+            color: rgba(255, 255, 255, 0.5);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 6px;
+        }
+
+        .contact-detail-row span {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .contact-detail-row a {
+            color: var(--cyan);
+        }
+
+        .contact-detail-row a:hover {
+            color: var(--white);
+        }
+
+        .qr-box-wrap {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 28px;
+            margin-top: 20px;
+        }
+
+        .qr-box {
+            width: 100px;
+            height: 100px;
+            background-color: var(--white);
+            padding: 8px;
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .qr-inner {
+            background-color: var(--navy);
+            width: 100%;
+            height: 100%;
+            border-radius: 4px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: var(--cyan);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 9px;
+            font-weight: 700;
+            text-align: center;
+            line-height: 1.2;
+        }
+
+        .qr-inner span {
+            color: var(--white);
+            font-size: 7px;
+        }
+
+        .qr-desc {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .qr-desc strong {
+            color: var(--cyan);
+            display: block;
+            font-size: 13px;
+            margin-bottom: 4px;
+        }
+
+        /* Success modal / popup */
+        .toast-success {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #10B981;
+            color: var(--white);
+            padding: 16px 24px;
+            border-radius: var(--radius-sm);
+            box-shadow: 0 10px 30px rgba(16, 185, 129, 0.3);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transform: translateY(100px);
+            opacity: 0;
+            transition: var(--transition);
+            z-index: 1100;
+        }
+
+        .toast-success.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #050E1A;
+            color: rgba(255, 255, 255, 0.6);
+            padding: 60px 0 30px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: 13px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-col h4 {
+            color: var(--white);
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        .footer-logo {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 18px;
+            color: var(--white);
+            margin-bottom: 16px;
+        }
+
+        .footer-logo span {
+            color: var(--cyan);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 30px;
+            text-align: center;
+            font-size: 12px;
+        }
+
+        /* PDF Modal Styles */
+        .pdf-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(11, 30, 54, 0.7);
+            backdrop-filter: blur(5px);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: var(--transition);
+        }
+
+        .pdf-modal.show {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .pdf-modal-content {
+            background-color: var(--white);
+            width: 90%;
+            max-width: 1100px;
+            height: 85%;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-lg);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            transform: translateY(30px);
+            transition: var(--transition);
+        }
+
+        .pdf-modal.show .pdf-modal-content {
+            transform: translateY(0);
+        }
+
+        .pdf-modal-header {
+            padding: 16px 24px;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .pdf-modal-title {
+            font-size: 16px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            color: var(--navy);
+            margin: 0;
+        }
+
+        .pdf-modal-close {
+            background: transparent;
+            border: none;
+            font-size: 28px;
+            color: var(--text-light);
+            cursor: pointer;
+            transition: var(--transition);
+            line-height: 1;
+        }
+
+        .pdf-modal-close:hover {
+            color: var(--navy);
+        }
+
+        .pdf-modal-body {
+            flex-grow: 1;
+            background-color: #525659;
+        }
+
+        /* Mobile specific doc card overrides */
+        @media (max-width: 600px) {
+            .doc-card {
+                flex-direction: column;
+                align-items: stretch !important;
+                gap: 16px !important;
+            }
+            .doc-card > div:nth-child(2) {
+                justify-content: flex-start;
+            }
+        }
+
+        /* Responsive breakpoints */
+        @media (max-width: 992px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+
+            .hero-content p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-actions {
+                justify-content: center;
+            }
+
+            .hero-trust {
+                justify-content: center;
+            }
+
+            .challenges-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .product-img-wrap {
+                order: -1;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .library-grid {
+                grid-template-columns: 1fr !important;
+                gap: 40px !important;
+            }
+
+            .case-grid {
+                grid-template-columns: 1fr !important;
+                gap: 24px !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section {
+                padding: 60px 0;
+            }
+
+            .hero {
+                padding: 140px 0 60px 0;
+            }
+
+            .section-header {
+                margin-bottom: 40px;
+            }
+
+            .section-header h2 {
+                font-size: 26px;
+            }
+
+            .hero-content h1 {
+                font-size: 30px;
+            }
+
+            .hero-content p {
+                font-size: 15px;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+                width: 100%;
+                max-width: 320px;
+                margin: 0 auto 30px auto;
+            }
+
+            .hero-trust {
+                flex-direction: column;
+                gap: 16px;
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background-color: var(--white);
+                border-bottom: 1px solid var(--border);
+                flex-direction: column;
+                padding: 30px 24px;
+                gap: 20px;
+                box-shadow: var(--shadow-md);
+                display: none;
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .hamburger.active span:nth-child(1) {
+                transform: translateY(8px) rotate(45deg);
+            }
+
+            .hamburger.active span:nth-child(2) {
+                opacity: 0;
+            }
+
+            .hamburger.active span:nth-child(3) {
+                transform: translateY(-8px) rotate(-45deg);
+            }
+
+            .challenges-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hygienic-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .case-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="nav-container">
+                <a href="#" class="logo-wrap">
+                    <div class="logo-main">MURRPLASTIK<span>VN</span></div>
+                    <div class="logo-divider"></div>
+                    <div class="logo-partner">T&T VINA đại lý chính thức</div>
+                </a>
+                
+                <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#about" class="nav-link">Giới thiệu</a></li>
+                    <li><a href="#why" class="nav-link">Thách thức</a></li>
+                    <li><a href="#features" class="nav-link">Giải pháp</a></li>
+                    <li><a href="#showroom" class="nav-link">Sản phẩm</a></li>
+                    <li><a href="#library" class="nav-link">Tài liệu</a></li>
+                    <li><a href="#cases" class="nav-link">Dự án</a></li>
+                    <li><a href="#contact" class="nav-link">Liên hệ</a></li>
+                    <li><a href="https://murrplastikvn.com/index.html#contact" target="_blank" class="btn btn-primary" style="padding: 10px 20px; font-size: 13px;">Báo Giá Nhanh</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <span class="badge-cyan">Murrplastik Systemtechnik (Đức)</span>
+                    <h1>Giải pháp đi dây cáp vệ sinh tối ưu cho nhà máy F&B</h1>
+                    <p>Hệ thống tấm dẫn cáp thép không gỉ cao cấp và ống bảo vệ đạt tiêu chuẩn vệ sinh khắt khe nhất (FDA/EHEDG), chống đọng thực phẩm, kháng hóa chất tẩy rửa mạnh.</p>
+                    
+                    <div class="hero-actions">
+                        <a href="https://murrplastikvn.com/index.html#contact" target="_blank" class="btn btn-primary">Nhận báo giá chào dự án</a>
+                        <a href="Exp/f&b_hygienic_cabling_murrplastik_pdf.pdf" download class="btn btn-secondary">Tải Brochure PDF (26MB)</a>
+                    </div>
+                    
+                    <div class="hero-trust">
+                        <div class="trust-item">
+                            <span style="color: var(--blue); font-size: 18px;">★</span>
+                            <span>100% Chính hãng Đức</span>
+                        </div>
+                        <div class="trust-item">
+                            <span style="color: var(--blue); font-size: 18px;">★</span>
+                            <span>Đầy đủ CO/CQ</span>
+                        </div>
+                        <div class="trust-item">
+                            <span style="color: var(--blue); font-size: 18px;">★</span>
+                            <span>T&T Vina độc quyền ACS/KDH</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="visual-card">
+                        <img src="hero image.png" alt="Giải pháp đi dây cáp vệ sinh Murrplastik F&B" style="width: 100%; border-radius: var(--radius-md); object-fit: cover;">
+                        
+                        <div class="floating-spec">
+                            <div class="spec-title">Tiêu chuẩn thiết kế</div>
+                            <div class="spec-val">Hygienic Design</div>
+                            <div class="spec-desc">Độ nhám Ra &lt; 0.8 µm chống đọng thực phẩm, đạt tiêu chuẩn FDA/EHEDG.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about" style="background-color: var(--white);">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-cyan">Đối tác chiến lược</span>
+                <h2>Murrplastik & T&T Vina</h2>
+                <p>T&T Vina Industrial Co., Ltd được ủy quyền phân phối chính thức các dòng sản phẩm quản lý cáp chất lượng cao của Murrplastik tại thị trường Việt Nam.</p>
+            </div>
+            
+            <div style="background-color: var(--grey-bg); border: 1px solid var(--border); padding: 30px; border-radius: var(--radius-md); text-align: center;">
+                <p style="font-size: 15px; color: var(--text-dark); max-width: 900px; margin: 0 auto; line-height: 1.8;">
+                    <strong>Murrplastik Systemtechnik GmbH (Đức)</strong> là thương hiệu tiên phong thế giới về giải pháp quản lý cáp. Các sản phẩm của hãng được sử dụng phổ biến trong các dây chuyền lắp ráp ô tô, robot tự động hóa và đặc biệt là các giải pháp chống vi khuẩn, chống bám dính đạt chứng nhận y tế cho ngành <strong>Thực phẩm & Đồ uống (F&B)</strong>.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Challenges Section -->
+    <section class="section" id="why">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-cyan">Thách thức hệ thống</span>
+                <h2>Khó khăn đi dây cáp trong nhà máy F&B</h2>
+                <p>Khu vực chế biến thực phẩm có môi trường làm việc cực kỳ khắc nghiệt, đòi hỏi khắt khe về an toàn vệ sinh.</p>
+            </div>
+            
+            <div class="challenges-grid">
+                <div class="challenge-card">
+                    <div class="challenge-icon">🧪</div>
+                    <h3>Kháng hóa chất mạnh</h3>
+                    <p>Các dây chuyền phải vệ sinh liên tục bằng axit và kiềm mạnh làm ăn mòn các khớp nối nhựa và kim loại thường.</p>
+                </div>
+                <div class="challenge-card">
+                    <div class="challenge-icon">🚿</div>
+                    <h3>Áp lực nước IP69K</h3>
+                    <p>Xịt rửa áp lực nước nóng rất cao để diệt khuẩn khiến nước dễ xâm nhập vào hệ thống điện qua lỗ luồn cáp thông thường.</p>
+                </div>
+                <div class="challenge-card">
+                    <div class="challenge-icon">🦠</div>
+                    <h3>Rủi ro vi khuẩn tích tụ</h3>
+                    <p>Các ngóc ngách, ren ốc lồi lõm là nơi thực phẩm bám dính, tạo ổ sinh sôi cho nấm mốc khó lau chùi sạch.</p>
+                </div>
+                <div class="challenge-card">
+                    <div class="challenge-icon">📜</div>
+                    <h3>Tiêu chuẩn vệ sinh FDA</h3>
+                    <p>Hệ thống bắt buộc phải sử dụng các vật liệu không gây độc hại, đạt tiêu chuẩn FDA và EHEDG để tiếp xúc thực phẩm.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Features Section -->
+    <section class="section hygienic" id="features">
+        <div class="container">
+            <div class="hygienic-grid">
+                <div class="hero-visual">
+                    <div class="visual-card" style="box-shadow: var(--shadow-sm); padding: 0; overflow: hidden; background-color: var(--navy);">
+                        <video autoplay loop muted playsinline style="width: 100%; display: block; border-radius: var(--radius-md);">
+                            <source src="Công nghiệp F&B_1.mp4" type="video/mp4">
+                            Trình duyệt của bạn không hỗ trợ phát video.
+                        </video>
+                    </div>
+                </div>
+                
+                <div class="hygienic-content">
+                    <span class="badge-cyan">Công nghệ đột phá</span>
+                    <h3>Thế nào là thiết kế Hygienic Design của Murrplastik?</h3>
+                    <p style="color: var(--text-light); margin-bottom: 24px; font-size: 15px;">Dòng sản phẩm cao cấp bằng thép không gỉ được tối ưu hóa cơ khí hoàn hảo nhằm loại bỏ toàn bộ điểm chết tích tụ chất bẩn.</p>
+                    
+                    <ul class="hygienic-list">
+                        <li>
+                            <strong>Thiết kế hoàn toàn không góc chết:</strong>
+                            Tất cả các góc và khớp nối đều được bo tròn với bán kính chuyển tiếp tối thiểu 3mm để dễ lau chùi, thực phẩm tự trôi đi khi xịt rửa.
+                        </li>
+                        <li>
+                            <strong>Thép đánh bóng cơ học Ra &lt; 0.8 µm:</strong>
+                            Sử dụng thép không gỉ V2A (1.4301) hoặc V4A (1.4404) siêu bóng mịn, vi khuẩn không có cơ hội bám dính cơ học.
+                        </li>
+                        <li>
+                            <strong>Cố định ren ẩn mặt sau:</strong>
+                            Các bu lông ren hàn phẳng ở mặt sau giúp mặt trước phẳng mịn hoàn toàn, không có chi tiết thừa lồi lõm đọng nước bẩn.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showroom Section -->
+    <section class="section" id="showroom">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-cyan">Danh mục giải pháp</span>
+                <h2>Sản phẩm chuyên dụng F&B</h2>
+                <p>Khám phá các dòng sản phẩm quản lý cáp Murrplastik đạt chứng nhận vệ sinh quốc tế.</p>
+            </div>
+            
+            <div class="showroom-tabs">
+                <button class="tab-btn active" id="tab-btn-steel" onclick="switchTab('steel')">Tấm Dẫn Cáp Thép FDA</button>
+                <button class="tab-btn" id="tab-btn-plastic" onclick="switchTab('plastic')">Tấm Dẫn Cáp Nhựa FDA</button>
+                <button class="tab-btn" id="tab-btn-conduits" onclick="switchTab('conduits')">Ống dẫn & Máng xích</button>
+                <button class="tab-btn" id="tab-btn-ties" onclick="switchTab('ties')">Lạt Nhựa Dò Kim Loại</button>
+            </div>
+            
+            <!-- Tab 1: Steel Plates -->
+            <div class="tab-content active" id="tab-content-steel">
+                <div class="product-card-wrap">
+                    <div class="product-grid">
+                        <div class="product-info">
+                            <span class="badge-cyan">Dòng Premium</span>
+                            <h3>Tấm dẫn cáp Thép không gỉ FDA</h3>
+                            <p class="product-desc">Giải pháp đi dây cáp liền khối hoặc tháo lắp bằng thép không gỉ V2A/V4A chuẩn thiết kế vệ sinh cao cấp nhất.</p>
+                            <ul class="product-features">
+                                <li><strong>KDP/S-FDA-HD:</strong> Dành cho cáp trần chưa bấm đầu, luồn cáp mật độ cao chỉ bằng thao tác nhấn trực tiếp.</li>
+                                <li><strong>KDL/H-VA-FDA:</strong> Khung thép có thể tách đôi để đi cáp đã bấm sẵn phích cắm (đường truyền mạng, jack kết nối máy tính).</li>
+                                <li><strong>Tiêu chuẩn:</strong> Đạt cấp bảo vệ IP69K, chống xịt nước nóng áp lực lớn, gioăng cao su màu xanh lam dễ phát hiện bẩn.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="product-img-wrap">
+                            <img src="Ảnh sản phẩm/KDH_KDL_H-VA-FDA_Produkt.png" alt="Sản phẩm tấm dẫn cáp thép FDA">
+                        </div>
+                    </div>
+                    
+                    <div class="table-responsive-wrap">
+                        <table class="spec-table">
+                            <thead>
+                                <tr>
+                                    <th>Model Sản Phẩm</th>
+                                    <th>Vật Liệu Khung</th>
+                                    <th>Chuẩn Kháng Nước</th>
+                                    <th>Kiểu Cáp Hỗ Trợ</th>
+                                    <th>Ưu Điểm Ứng Dụng</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>KDP/S-FDA-HD</strong></td>
+                                    <td>Thép không gỉ V2A / V4A</td>
+                                    <td>IP69K</td>
+                                    <td>Cáp trần (chưa bấm đầu)</td>
+                                    <td>Lắp đặt tại mặt tủ tiếp xúc thực phẩm trực tiếp (Khu Splash Zone)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>KDL/H-VA-FDA</strong></td>
+                                    <td>Khung thép V2A / Gioăng TPE xanh</td>
+                                    <td>IP69K</td>
+                                    <td>Cáp đã bấm sẵn đầu nối</td>
+                                    <td>Đi dây điều khiển robot, đường truyền cảm biến có đầu cáp lớn</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="table-tip">ℹ️ Vuốt ngang để xem đầy đủ bảng thông số kỹ thuật</div>
+                </div>
+            </div>
+            
+            <!-- Tab 2: Plastic Plates -->
+            <div class="tab-content" id="tab-content-plastic">
+                <div class="product-card-wrap">
+                    <div class="product-grid">
+                        <div class="product-info">
+                            <span class="badge-cyan">Dòng Standard</span>
+                            <h3>Tấm dẫn cáp Nhựa thực phẩm FDA</h3>
+                            <p class="product-desc">Giải pháp kinh tế nhưng đạt hiệu năng an toàn cao với nhựa trắng nguyên sinh chuẩn FDA dễ lau rửa.</p>
+                            <ul class="product-features">
+                                <li><strong>KDP/Z-FDA:</strong> Màng cao su kết nối kép dẻo dai giúp tăng mật độ luồn cáp tối đa trên tủ điện nhỏ.</li>
+                                <li><strong>KDL/D-FDA:</strong> Khung nhựa tháo rời hoàn toàn, giúp luồn cáp có sẵn đầu nối siêu nhanh và hỗ trợ giảm căng cáp.</li>
+                                <li><strong>Nhận diện bẩn:</strong> Khung nhựa trắng sáng giúp người vận hành dễ dàng phát hiện vết nấm mốc hoặc chất bẩn bằng mắt thường.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="product-img-wrap">
+                            <img src="Ảnh sản phẩm/murrplastik-entry-plates-5x7-1.jpg" alt="Sản phẩm tấm dẫn cáp nhựa FDA">
+                        </div>
+                    </div>
+                    
+                    <div class="table-responsive-wrap">
+                        <table class="spec-table">
+                            <thead>
+                                <tr>
+                                    <th>Model Sản Phẩm</th>
+                                    <th>Vật Liệu Khung</th>
+                                    <th>Chuẩn Kháng Nước</th>
+                                    <th>Gioăng đệm</th>
+                                    <th>Tính Năng Nổi Bật</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>KDP/Z-FDA</strong></td>
+                                    <td>Nhựa thực phẩm trắng đạt FDA</td>
+                                    <td>IP69K</td>
+                                    <td>Màng EPDM màu xanh nước biển</td>
+                                    <td>Không góc khuất, mật độ luồn cáp cực kỳ cao trên tủ điện</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>KDL/D-FDA</strong></td>
+                                    <td>Nhựa thực phẩm trắng đạt FDA</td>
+                                    <td>IP65</td>
+                                    <td>Khối đệm TPE có thể tháo lắp</td>
+                                    <td>Tích hợp giảm căng cáp, tháo rời khung không cần ngắt cáp</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="table-tip">ℹ️ Vuốt ngang để xem đầy đủ bảng thông số kỹ thuật</div>
+                </div>
+            </div>
+            
+            <!-- Tab 3: Conduits & Chains -->
+            <div class="tab-content" id="tab-content-conduits">
+                <div class="product-card-wrap">
+                    <div class="product-grid">
+                        <div class="product-info">
+                            <span class="badge-cyan">Bảo vệ cáp động lực học</span>
+                            <h3>Ống bảo vệ cáp & Máng xích nhựa vệ sinh</h3>
+                            <p class="product-desc">Bảo vệ cáp cấp nguồn và cáp tín hiệu tránh khỏi các tác động cơ lý học và hóa chất tẩy rửa mạnh trên cơ cấu di động.</p>
+                            <ul class="product-features">
+                                <li><strong>EVOCHAIN® MAX MP 420:</strong> Xích dẫn cáp vệ sinh với thiết kế các mắt xích kín kẽ, dễ vệ sinh, không đọng bụi thực phẩm.</li>
+                                <li><strong>Ống dẫn cáp FDA EW-R-PP:</strong> Ống ruột gà nhựa kháng axit/kiềm tốt, đạt tiêu chuẩn an toàn thực phẩm.</li>
+                                <li><strong>Đầu nối vệ sinh:</strong> Kết cấu đầu nối bo tròn nhẵn mịn bằng nhựa hoặc thép không gỉ giúp bịt kín đầu ống cáp.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="product-img-wrap">
+                            <img src="Ảnh sản phẩm/Evochain_420_konfektioniert_freisteller.png" alt="Máng xích nhựa Evochain MP 420">
+                        </div>
+                    </div>
+                    
+                    <div class="table-responsive-wrap">
+                        <table class="spec-table">
+                            <thead>
+                                <tr>
+                                    <th>Dòng Sản Phẩm</th>
+                                    <th>Ứng Dụng Chính</th>
+                                    <th>Đặc Điểm Vệ Sinh</th>
+                                    <th>Chứng Nhận / Tiêu Chuẩn</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>EVOCHAIN® MAX MP 420</strong></td>
+                                    <td>Bảo vệ cáp nguồn cho robot, băng chuyền chuyển động liên tục</td>
+                                    <td>Mắt xích nhẵn, dễ xịt rửa, chống kẹt mảnh thực phẩm</td>
+                                    <td>FDA, Ecolab</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Ống ruột gà & Đầu nối SUV</strong></td>
+                                    <td>Dẫn cáp từ máng chính xuống động cơ, cảm biến khu vực ẩm ướt</td>
+                                    <td>Kháng axit tẩy rửa, khớp đầu nối bo tròn kín nước</td>
+                                    <td>IP69K, FDA</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="table-tip">ℹ️ Vuốt ngang để xem đầy đủ bảng thông số kỹ thuật</div>
+                </div>
+            </div>
+            
+            <!-- Tab 4: Metal Detectable Ties -->
+            <div class="tab-content" id="tab-content-ties">
+                <div class="product-card-wrap">
+                    <div class="product-grid">
+                        <div class="product-info">
+                            <span class="badge-cyan">Phòng chống dị vật</span>
+                            <h3>Lạt nhựa thông minh phát hiện dị vật (FDA)</h3>
+                            <p class="product-desc">Giải pháp cột dây an toàn tuyệt đối cho các vị trí trực tiếp nằm trên băng tải thực phẩm hở.</p>
+                            <ul class="product-features">
+                                <li><strong>Tích hợp bột kim loại:</strong> Nhựa PA6.6 được pha trộn bột hạt kim loại phân tán đều bên trong, giúp máy dò kim loại dễ dàng phát hiện khi lạt đứt rơi vào dây chuyền.</li>
+                                <li><strong>Độ nhạy tia X:</strong> Dễ dàng nhận diện bằng máy chụp tia X kiểm tra sản phẩm.</li>
+                                <li><strong>Màu xanh lam đặc trưng:</strong> Màu sắc nổi bật không tồn tại tự nhiên trong thực phẩm, giúp nhận diện nhanh bằng mắt thường.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="product-img-wrap">
+                            <img src="Ảnh sản phẩm/acs_kim loại.webp" alt="Lạt nhựa phát hiện dị vật">
+                        </div>
+                    </div>
+                    
+                    <div class="table-responsive-wrap">
+                        <table class="spec-table">
+                            <thead>
+                                <tr>
+                                    <th>Loại Lạt Nhựa</th>
+                                    <th>Cơ Chế Phát Hiện</th>
+                                    <th>Nhiệt Độ Hoạt Động</th>
+                                    <th>Màu Sắc</th>
+                                    <th>Chuẩn Vệ Sinh</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Lạt nhựa khóa FDA</strong></td>
+                                    <td>Máy dò kim loại, Máy quét tia X, Nhận diện bằng mắt</td>
+                                    <td>-40°C đến +85°C</td>
+                                    <td>Màu xanh lam đậm (Ocean Blue)</td>
+                                    <td>FDA Food Contact approved</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="table-tip">ℹ️ Vuốt ngang để xem đầy đủ bảng thông số kỹ thuật</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Library Section (Catalog & Documents Showcase) -->
+    <section class="section" id="library" style="background-color: var(--white); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-cyan">Tài liệu kỹ thuật</span>
+                <h2>Thư viện Catalog & Poster F&B</h2>
+                <p>Xem trực tiếp trên trình duyệt hoặc tải về toàn bộ tài liệu chính thức từ Murrplastik & T&T Vina.</p>
+            </div>
+            
+            <div class="library-grid" style="display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: center;">
+                <div class="library-docs" style="display: flex; flex-direction: column; gap: 20px;">
+                    
+                    <!-- Document Card 1 -->
+                    <div class="doc-card" style="background-color: var(--grey-bg); border: 1.5px solid var(--border); border-radius: var(--radius-md); padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; box-shadow: var(--shadow-sm); transition: var(--transition);">
+                         <div style="display: flex; align-items: center; gap: 16px;">
+                             <div style="font-size: 32px; color: var(--blue);">📄</div>
+                             <div>
+                                 <h4 style="font-size: 15px; margin-bottom: 4px; color: var(--navy); font-weight: 700;">Brochure Giải Pháp Đi Dây F&B</h4>
+                                 <span style="font-size: 11px; color: var(--text-light); font-weight: 500;">Định dạng: PDF | Dung lượng: 26.0 MB</span>
+                             </div>
+                         </div>
+                         <div style="display: flex; gap: 10px; flex-shrink: 0;">
+                             <button onclick="openPdf('Exp/f%26b_hygienic_cabling_murrplastik_pdf.pdf', 'Brochure Giải Pháp Đi Dây F&B')" class="btn btn-secondary" style="padding: 10px 18px; font-size: 13px; border-radius: var(--radius-sm);">Xem trực tuyến</button>
+                             <a href="Exp/f%26b_hygienic_cabling_murrplastik_pdf.pdf" download class="btn btn-primary" style="padding: 10px 18px; font-size: 13px; border-radius: var(--radius-sm);">Tải về</a>
+                         </div>
+                    </div>
+                    
+                    <!-- Document Card 2 -->
+                    <div class="doc-card" style="background-color: var(--grey-bg); border: 1.5px solid var(--border); border-radius: var(--radius-md); padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; box-shadow: var(--shadow-sm); transition: var(--transition);">
+                         <div style="display: flex; align-items: center; gap: 16px;">
+                             <div style="font-size: 32px; color: var(--blue);">📖</div>
+                             <div>
+                                 <h4 style="font-size: 15px; margin-bottom: 4px; color: var(--navy); font-weight: 700;">Catalog Tấm Dẫn Cáp FDA Murrplastik</h4>
+                                 <span style="font-size: 11px; color: var(--text-light); font-weight: 500;">Định dạng: PDF | Dung lượng: 9.3 MB</span>
+                             </div>
+                         </div>
+                         <div style="display: flex; gap: 10px; flex-shrink: 0;">
+                             <button onclick="openPdf('Catalog/cable_entry_systems_FDA_broshure_murrplastik_vn.pdf', 'Catalog Tấm Dẫn Cáp FDA Murrplastik')" class="btn btn-secondary" style="padding: 10px 18px; font-size: 13px; border-radius: var(--radius-sm);">Xem trực tuyến</button>
+                             <a href="Catalog/cable_entry_systems_FDA_broshure_murrplastik_vn.pdf" download class="btn btn-primary" style="padding: 10px 18px; font-size: 13px; border-radius: var(--radius-sm);">Tải về</a>
+                         </div>
+                    </div>
+                    
+                    <!-- Document Card 3 -->
+                    <div class="doc-card" style="background-color: var(--grey-bg); border: 1.5px solid var(--border); border-radius: var(--radius-md); padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; box-shadow: var(--shadow-sm); transition: var(--transition);">
+                         <div style="display: flex; align-items: center; gap: 16px;">
+                             <div style="font-size: 32px; color: var(--blue);">🗺️</div>
+                             <div>
+                                 <h4 style="font-size: 15px; margin-bottom: 4px; color: var(--navy); font-weight: 700;">Poster Sơ Đồ Đi Dây F&B A2 (Bản Việt)</h4>
+                                 <span style="font-size: 11px; color: var(--text-light); font-weight: 500;">Định dạng: PDF | Dung lượng: 6.1 MB</span>
+                             </div>
+                         </div>
+                         <div style="display: flex; gap: 10px; flex-shrink: 0;">
+                             <button onclick="openPdf('Catalog/Poster_A2_FoodBeverage_murrplastik_preview_VN.pdf', 'Poster Sơ Đồ Đi Dây F&B A2')" class="btn btn-secondary" style="padding: 10px 18px; font-size: 13px; border-radius: var(--radius-sm);">Xem trực tuyến</button>
+                             <a href="Catalog/Poster_A2_FoodBeverage_murrplastik_preview_VN.pdf" download class="btn btn-primary" style="padding: 10px 18px; font-size: 13px; border-radius: var(--radius-sm);">Tải về</a>
+                         </div>
+                    </div>
+                    
+                </div>
+                
+                <div class="library-video">
+                    <div class="visual-card" style="box-shadow: var(--shadow-lg); padding: 0; overflow: hidden; background-color: var(--navy);">
+                        <video autoplay loop muted playsinline style="width: 100%; display: block; border-radius: var(--radius-md);">
+                            <source src="Vid_Poster_A2_FoodBeverage_murrplastik.mp4" type="video/mp4">
+                            Trình duyệt của bạn không hỗ trợ phát video.
+                        </video>
+                        <div class="floating-spec" style="bottom: 24px; right: 24px; padding: 12px 16px; min-width: 180px;">
+                            <div class="spec-title">Sơ đồ nhà máy</div>
+                            <div class="spec-val" style="font-size: 14px; margin-bottom: 2px;">Poster Khổ A2</div>
+                            <div class="spec-desc" style="font-size: 9px; line-height: 1.25;">Sơ đồ tổng quan toàn bộ vị trí đi dây cáp vệ sinh chuẩn GMP & FDA.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section class="section cases" id="cases">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-cyan">Hiệu quả thực tế</span>
+                <h2>Chứng thực từ các dự án toàn cầu</h2>
+                <p>Khám phá cách các nhà sản xuất máy thực phẩm và nhà máy sữa giải quyết triệt để rủi ro vệ sinh với Murrplastik.</p>
+            </div>
+            
+            <div class="case-grid">
+                <div class="case-card">
+                    <div class="case-img">
+                        <img src="Hình ảnh thực tế/Velec Systems (nhà sản xuất máy làm xúc xích)_1.png" alt="Máy làm xúc xích Velec Systems">
+                    </div>
+                    <div class="case-info">
+                        <span class="partner-label">VELEC SYSTEMS (PHÁP) - NHÀ MÁY THỊT</span>
+                        <h3>Hệ thống máy phân phối xúc xích tự động</h3>
+                        <p>Máy hoạt động liên tục trong môi trường trực tiếp tiếp xúc thịt tươi sống, yêu cầu xịt rửa khử trùng hóa chất và nước nóng áp lực lớn hàng ngày.</p>
+                        <ul class="case-results">
+                            <li><strong>Giải pháp:</strong> Lắp đặt KDP/S-FDA-HD thép không gỉ V4A.</li>
+                            <li><strong>Kết quả:</strong> Đạt tiêu chuẩn an toàn thực phẩm IFS cao nhất, thời gian vệ sinh máy giảm 40 phút mỗi ca.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="case-card">
+                    <div class="case-img">
+                        <img src="Hình ảnh thực tế/Züger AG (Thụy Sĩ) Các đầu nối cáp kim loại.png" alt="Nhà máy sữa Züger AG">
+                    </div>
+                    <div class="case-info">
+                        <span class="partner-label">ZÜGER AG (THỤY SĨ) - NHÀ MÁY SỮA</span>
+                        <h3>Đường ống truyền dẫn nguyên liệu sữa tươi</h3>
+                        <p>Môi trường chế biến sữa có độ ẩm cực kỳ cao, sữa dễ lên men bám dính vào các khớp nối điện và luồn cáp thông thường gây nấm mốc.</p>
+                        <ul class="case-results">
+                            <li><strong>Giải pháp:</strong> Sử dụng hệ thống đầu nối cáp kim loại bo tròn chuẩn Hygienic.</li>
+                            <li><strong>Kết quả:</strong> Loại bỏ hoàn toàn vi khuẩn tích tụ tại lỗ luồn cáp, đạt chứng nhận vi sinh của Thụy Sĩ.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="case-card">
+                    <div class="case-img" style="position: relative;">
+                        <img src="Ảnh sản phẩm/Multi_products.jpg" alt="Video thực tế giải pháp Murrplastik F&B">
+                        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(11, 30, 54, 0.45); display: flex; align-items: center; justify-content: center;">
+                            <a href="https://www.facebook.com/reel/1350946683801184" target="_blank" style="width: 54px; height: 54px; background-color: var(--cyan); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 20px; box-shadow: 0 4px 15px rgba(6, 182, 212, 0.4); transition: var(--transition); text-decoration: none; font-weight: bold; padding-left: 4px;">
+                                ▶
+                            </a>
+                        </div>
+                    </div>
+                    <div class="case-info">
+                        <span class="partner-label">VIDEO THỰC TẾ - FACEBOOK REELS</span>
+                        <h3>Video cận cảnh hệ thống đi dây chuẩn vệ sinh</h3>
+                        <p>Theo dõi trực quan cấu tạo thực tế và các thử nghiệm độ kín khít, chống đọng bẩn của giải pháp quản lý luồn cáp Murrplastik trong môi trường F&B.</p>
+                        <ul class="case-results">
+                            <li><strong>Giải pháp:</strong> Trải nghiệm thực tế qua video ngắn.</li>
+                            <li><strong>Xem ngay:</strong> Click vào nút Play ở trên để truy cập và xem chi tiết Reel trên Facebook.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Lead Form Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-form-wrap" style="display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 40px; background-color: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-md);">
+                    <span class="badge-cyan">Tư vấn & Báo giá</span>
+                    <h3 style="font-size: 26px; margin-bottom: 16px; color: var(--navy);">Yêu cầu Khảo sát & Báo giá Dự án</h3>
+                    <p style="font-size: 14.5px; line-height: 1.8; margin-bottom: 28px; color: var(--text-dark);">
+                        Đội ngũ chuyên viên kỹ thuật của T&T Vina sẵn sàng hỗ trợ khảo sát hiện trạng trực tiếp tại nhà máy, thiết kế giải pháp quản lý đi dây tối ưu và cung cấp các bảng mẫu thử (sample board) hoàn toàn miễn phí cho dự án của bạn.
+                    </p>
+                    <a href="https://murrplastikvn.com/index.html#contact" target="_blank" class="btn btn-primary" style="padding: 16px 32px; font-size: 15px; width: 100%; text-align: center; justify-content: center; font-weight: 700;">
+                        Liên hệ nhận tư vấn & báo giá tại murrplastikvn.com
+                    </a>
+                </div>
+                
+                <div class="contact-info-panel">
+                    <div class="info-panel-top">
+                        <h3>Thông tin đại lý ủy quyền</h3>
+                        
+                        <div class="contact-detail-row">
+                            <label>Đại diện phân phối tại Việt Nam</label>
+                            <span>CÔNG TY TNHH CÔNG NGHIỆP T&T VINA</span>
+                        </div>
+                        
+                        <div class="contact-detail-row">
+                            <label>Hotline tư vấn dự án</label>
+                            <span><a href="tel:0973363824">0973.363.824</a></span>
+                        </div>
+                        
+                        <div class="contact-detail-row">
+                            <label>Email tiếp nhận yêu cầu báo giá</label>
+                            <span><a href="mailto:sales@murrplastik-vn.com">sales@murrplastik-vn.com</a></span>
+                        </div>
+                    </div>
+                    
+                    <div class="qr-box-wrap">
+                        <img src="Murrplastik_qrcode.png" alt="Murrplastik Việt Nam QR Code" style="width: 100px; height: 100px; border-radius: var(--radius-sm); border: 2px solid var(--white); background-color: var(--white); padding: 4px; object-fit: contain;">
+                        <div class="qr-desc">
+                            <strong>Quét mã kết nối Zalo</strong>
+                            Kết nối nhanh với kỹ thuật viên T&T Vina qua Zalo/Hotline hoặc truy cập website đại lý: <a href="https://murrplastikvn.com" target="_blank" style="color: var(--cyan); text-decoration: underline;">murrplastikvn.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Toast -->
+    <div class="toast-success" id="successToast">
+        <span style="font-size: 20px;">✓</span>
+        <div>
+            <strong style="display: block; font-family: 'Plus Jakarta Sans', sans-serif;">Gửi thành công!</strong>
+            Cảm ơn bạn. Chúng tôi sẽ liên hệ lại ngay trong giây lát.
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">MURRPLASTIK<span>VN</span></div>
+                    <p style="margin-bottom: 20px; line-height: 1.7;">Đại lý chính thức được Murrplastik Systemtechnik GmbH (Đức) ủy quyền phân phối hệ thống quản lý cáp, energy chain, conduit và giải pháp tem nhãn tự động hóa tại Việt Nam.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Liên kết nhanh</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">Về chúng tôi</a></li>
+                        <li><a href="#why">Thách thức hệ thống</a></li>
+                        <li><a href="#showroom">Danh mục sản phẩm</a></li>
+                        <li><a href="#cases">Dự án thực tế</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Tài liệu & Chứng nhận</h4>
+                    <ul class="footer-links">
+                        <li><a href="f%26b_hygienic_cabling_murrplastik_updated.pdf" download>Tải Brochure F&B (PDF)</a></li>
+                        <li><a href="https://murrplastikvn.com" target="_blank">Website Phân phối Murrplastik</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 T&T Vina Industrial Co., Ltd. Tất cả quyền được bảo lưu. Sản phẩm sản xuất bởi Murrplastik (Đức).</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Scroll navigation effect
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+
+        hamburger.addEventListener('click', function() {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+            
+            const expanded = hamburger.getAttribute('aria-expanded') === 'true' || false;
+            hamburger.setAttribute('aria-expanded', !expanded);
+        });
+
+        // Close mobile menu when nav link is clicked
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+                hamburger.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        // Showroom tab switcher
+        function switchTab(tabId) {
+            // Remove active class from all buttons
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            // Remove active class from all contents
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.remove('active');
+            });
+
+            // Add active class to selected button and content
+            document.getElementById('tab-btn-' + tabId).classList.add('active');
+            document.getElementById('tab-content-' + tabId).classList.add('active');
+        }
+
+        // Contact Form Submission
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const email = document.getElementById('email').value;
+            const company = document.getElementById('company').value;
+            const message = document.getElementById('message').value;
+
+            // Simple validation check
+            if (!name || !phone || !email || !company || !message) {
+                alert('Vui lòng điền đầy đủ các thông tin bắt buộc.');
+                return;
+            }
+
+            console.log('Lead capture info submitted:', { name, phone, email, company, message });
+
+            // Show success toast
+            const toast = document.getElementById('successToast');
+            toast.classList.add('show');
+
+            // Reset form (deprecated)
+        }
+
+        // PDF Modal toggles
+        function openPdf(url, title) {
+            // Check if mobile screen (less than 768px width)
+            if (window.innerWidth < 768) {
+                // Open directly in new tab for native mobile PDF experience
+                window.open(url, '_blank');
+                return;
+            }
+            
+            const modal = document.getElementById('pdfModal');
+            const frame = document.getElementById('pdfFrame');
+            const modalTitle = document.getElementById('pdfModalTitle');
+            
+            modalTitle.textContent = title;
+            frame.src = url;
+            modal.classList.add('show');
+            document.body.style.overflow = 'hidden'; // Lock background scroll
+        }
+
+        function closePdfModal() {
+            const modal = document.getElementById('pdfModal');
+            const frame = document.getElementById('pdfFrame');
+            
+            modal.classList.remove('show');
+            frame.src = '';
+            document.body.style.overflow = 'auto'; // Restore background scroll
+        }
+    </script>
+
+    <!-- PDF Modal -->
+    <div id="pdfModal" class="pdf-modal">
+        <div class="pdf-modal-content">
+            <div class="pdf-modal-header">
+                <h4 id="pdfModalTitle" class="pdf-modal-title">Xem tài liệu</h4>
+                <button class="pdf-modal-close" onclick="closePdfModal()">&times;</button>
+            </div>
+            <div class="pdf-modal-body">
+                <iframe id="pdfFrame" src="" frameborder="0" width="100%" height="100%"></iframe>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
